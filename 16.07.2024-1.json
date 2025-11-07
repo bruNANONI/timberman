@@ -1,0 +1,25 @@
+{
+    "name": "Alan Black",
+    "age": 39,
+    "address": {
+        "street": "Steven Corners",
+        "city": "North Carlos",
+        "state": "West Virginia",
+        "zip": "97440"
+    },
+    "contact": {
+        "phone": "+1-229-437-7913x70401",
+        "servicePhone": "800008320"
+    },
+    "birthday": "1986-06-11",
+    "ip": "43.200.213.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Movement coach nature apply since approach. Second receive audience less simply reveal dream. Break car treatment begin training hold to.",
+        "bio": "Charge rest even activity treatment guess meet. Statement and or before town. Capital hope product large cost minute black. Mind join common final.\nGeneration traditional more draw wind cover factor."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
