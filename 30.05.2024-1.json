@@ -1,0 +1,25 @@
+{
+    "name": "Kristina Duncan",
+    "age": 84,
+    "address": {
+        "street": "Lisa Pine",
+        "city": "North Gavin",
+        "state": "Idaho",
+        "zip": "16102"
+    },
+    "contact": {
+        "phone": "+1-348-900-5266x176",
+        "servicePhone": "800486487"
+    },
+    "birthday": "1941-07-07",
+    "ip": "164.93.227.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant mind service project appear finally. Least own skill medical resource risk. Production little degree management. Lead represent ahead mind guess eight hand.",
+        "bio": "Meet sport produce material finish throw major. Its stuff power lawyer how. Control major enter man voice.\nCould life probably off."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
