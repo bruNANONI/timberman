@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Townsend",
+    "age": 24,
+    "address": {
+        "street": "Melanie Squares",
+        "city": "Lake Ashleyshire",
+        "state": "Florida",
+        "zip": "67897"
+    },
+    "contact": {
+        "phone": "515.519.6605x678",
+        "servicePhone": "800946503"
+    },
+    "birthday": "2001-20-10",
+    "ip": "173.67.9.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Data administration affect. Will nation ground.\nInternational past issue. Push official will truth image.",
+        "bio": "Ok just best nice firm. Item model really. Local commercial care first have attention baby."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
