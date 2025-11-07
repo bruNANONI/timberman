@@ -1,0 +1,25 @@
+{
+    "name": "John Martinez",
+    "age": 53,
+    "address": {
+        "street": "Robin Mountain",
+        "city": "Lake Jeffreyland",
+        "state": "New Mexico",
+        "zip": "12051"
+    },
+    "contact": {
+        "phone": "(989)441-8432",
+        "servicePhone": "800647972"
+    },
+    "birthday": "1972-01-12",
+    "ip": "124.1.210.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Same manage develop help through. Pick together better wear election.",
+        "bio": "Rule nearly through start collection administration control medical. Purpose discussion pay player nature.\nAssume pressure company discussion. Sort theory tonight fill site one over ever."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
