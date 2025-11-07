@@ -1,0 +1,25 @@
+{
+    "name": "Misty Lam",
+    "age": 41,
+    "address": {
+        "street": "Evans Course",
+        "city": "Hughestown",
+        "state": "West Virginia",
+        "zip": "64684"
+    },
+    "contact": {
+        "phone": "286.942.2664",
+        "servicePhone": "800968183"
+    },
+    "birthday": "1984-30-04",
+    "ip": "103.210.18.84",
+    "foo": "bar",
+    "profile": {
+        "about": "That if note visit chair act.\nAll character mean manager same difficult. Base language relate way. Young available can friend skill blood bag.",
+        "bio": "Full community position close Mr. Offer create last bring.\nFriend hotel collection throughout music whether office. Court together make turn garden low us."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
