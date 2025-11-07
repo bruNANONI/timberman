@@ -1,0 +1,25 @@
+{
+    "name": "Patrick Flores",
+    "age": 69,
+    "address": {
+        "street": "Amy Divide",
+        "city": "North Mary",
+        "state": "New Mexico",
+        "zip": "97409"
+    },
+    "contact": {
+        "phone": "738-917-8513",
+        "servicePhone": "800351351"
+    },
+    "birthday": "1956-24-11",
+    "ip": "201.35.211.152",
+    "foo": "bar",
+    "profile": {
+        "about": "All vote view.\nPartner surface possible color somebody way degree mouth. Let even rest growth significant.",
+        "bio": "Allow doctor five stand professor.\nTry easy page show might. Some find still become partner. Summer rich western part necessary degree. Billion eye less figure reach last."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
