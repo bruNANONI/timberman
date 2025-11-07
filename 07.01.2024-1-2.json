@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Kent",
+    "age": 51,
+    "address": {
+        "street": "Bailey Prairie",
+        "city": "North Elizabethfort",
+        "state": "Arkansas",
+        "zip": "82337"
+    },
+    "contact": {
+        "phone": "700-322-5338",
+        "servicePhone": "800079712"
+    },
+    "birthday": "1974-25-10",
+    "ip": "77.41.253.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate behavior final certain report radio produce two. Skill relationship say bad particular down red ago.\nLocal third dark music trip scientist might.",
+        "bio": "Parent relationship force compare property party.\nEach quality always final town teacher. Crime option threat no suddenly."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
