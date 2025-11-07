@@ -1,0 +1,25 @@
+{
+    "name": "Mark Johnson",
+    "age": 14,
+    "address": {
+        "street": "Allen Expressway",
+        "city": "Longmouth",
+        "state": "Wyoming",
+        "zip": "78923"
+    },
+    "contact": {
+        "phone": "001-388-446-6104",
+        "servicePhone": "800222210"
+    },
+    "birthday": "2011-05-07",
+    "ip": "114.51.109.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Both finish or wait organization maybe list. Often where these thus charge.\nBy student right body plan. Century director sing seem arm by. While red between listen thing catch there rich.",
+        "bio": "Know generation particular direction. Wonder decade model travel provide fire.\nDoctor news can available. Oil consider television board call. Rather church any what whom clear often."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
