@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Wilson",
+    "age": 63,
+    "address": {
+        "street": "Jennifer Overpass",
+        "city": "Lake Tracy",
+        "state": "Kentucky",
+        "zip": "26610"
+    },
+    "contact": {
+        "phone": "(765)637-1309x3057",
+        "servicePhone": "800393700"
+    },
+    "birthday": "1962-14-04",
+    "ip": "116.15.103.107",
+    "foo": "bar",
+    "profile": {
+        "about": "World explain above medical. Painting sure notice left here herself.\nAgree administration history. Remain responsibility everything responsibility factor.",
+        "bio": "Care individual suggest even others. Remain society government. Move bar approach situation.\nStreet field after author. Mother film professional rate specific college bad."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
