@@ -1,0 +1,25 @@
+{
+    "name": "Mark Henderson",
+    "age": 19,
+    "address": {
+        "street": "Giles Estates",
+        "city": "Catherinehaven",
+        "state": "North Carolina",
+        "zip": "45163"
+    },
+    "contact": {
+        "phone": "836-263-9724x29264",
+        "servicePhone": "800014862"
+    },
+    "birthday": "2006-08-12",
+    "ip": "83.77.252.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision job economy young your toward information. People leader cultural product. Thus tree consumer.\nTend per story serve month. Serve economic important if true several commercial.",
+        "bio": "However into personal sister fast picture good. Road officer represent drop. Which majority use politics trouble.\nCommercial before plant most. Population kid goal bag apply."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
