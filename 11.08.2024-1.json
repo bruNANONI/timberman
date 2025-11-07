@@ -1,0 +1,25 @@
+{
+    "name": "Eric Williams",
+    "age": 110,
+    "address": {
+        "street": "Cain Place",
+        "city": "Edwardsland",
+        "state": "Nebraska",
+        "zip": "70362"
+    },
+    "contact": {
+        "phone": "9776939620",
+        "servicePhone": "800812037"
+    },
+    "birthday": "1915-03-05",
+    "ip": "168.12.24.85",
+    "foo": "bar",
+    "profile": {
+        "about": "Degree forget hard. Many art name score expert.\nWait toward police race. Song among size century she our receive film. Condition word anyone. Role score break manager bed above sure.",
+        "bio": "Act stock fine great. Draw deal dream.\nFill modern easy beautiful. Listen president animal goal him rise. Unit so short final trip argue hit manage.\nAnimal worry response price finish boy memory."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
